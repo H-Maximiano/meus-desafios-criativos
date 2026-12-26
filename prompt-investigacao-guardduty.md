@@ -21,7 +21,7 @@ O que eu preciso ao final: decidir se devo tratar o caso como um possível compr
 Contexto do ambiente, até onde eu consigo confirmar hoje:
 - A conta é usada para estudos e projetos pessoais de portfólio. Não há clientes nem sistema em produção, mas um acesso indevido poderia alterar ou apagar recursos e gerar custos.
 - No dia a dia, só eu administro a conta, usando um usuário IAM próprio. O usuário root não deveria ser usado nas tarefas normais.
-- O MFA do usuário root está ativado. O CloudTrail está habilitado na região principal da conta.
+- O MFA do usuário root está ativado. Ainda não confirmei se existe uma trilha do CloudTrail configurada na conta: até agora só usei EC2 no plano gratuito e nunca criei uma trilha.
 - Ainda não verifiquei qual ação foi executada com o root, se houve login no console, qual foi o endereço IP de origem, se o MFA foi usado na sessão ou se existem chaves de acesso do root ativas.
 - Também não confirmei se eu estava fazendo algum teste na conta no horário do achado.
 
